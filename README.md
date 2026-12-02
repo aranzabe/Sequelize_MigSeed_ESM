@@ -57,8 +57,8 @@ Y `.env`:
 ```jsx
 PORT="9090"
 
-DB_USER="fernando"
-DB_PASSWORD="Chubaca2024"
+DB_USER=
+DB_PASSWORD=
 DB_URL="localhost"
 DB_PORT=3306
 
